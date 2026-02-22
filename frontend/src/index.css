@@ -1,0 +1,32 @@
+@import "tailwindcss";
+body {
+  @apply bg-slate-950 text-white;
+  background: radial-gradient(circle at 20% 20%, #0f172a 0%, #020617 40%, #000000 100%);
+  overflow-x: hidden;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(120px);
+  opacity: 0.4;
+  z-index: 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  background: #06b6d4;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #0f172a;
+}
+
+input[type="range"]::-moz-range-thumb {
+  height: 16px;
+  width: 16px;
+  background: #06b6d4;
+  border-radius: 50%;
+  cursor: pointer;
+}
